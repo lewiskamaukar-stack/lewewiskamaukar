@@ -23,7 +23,7 @@ I am goal-driven, ambitious, and constantly learning — my aim is to turn autom
 - [**Jumia Scraper**](https://github.com/lewiskamaukar/jumia-scraper) – Scrapes products, prices, and images from Jumia, exports clean Excel files, and flags products below a set price threshold.  
 
 ## Contact
-- **Email: Lewiskalaukar@gmail.com  
+- **Email: Lewiskamaukar@gmail.com  
    WhatsApp: 0743341994
 
 ## ⚡ Fun Fact
